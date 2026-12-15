@@ -1,0 +1,42 @@
+{
+  "test_set_size": 86081,
+  "test_period": "January 2026 (Hold-out)",
+  "regression_metrics": {
+    "mae": 6.15,
+    "rmse": 9.68,
+    "mape_pct": 28.4,
+    "within_5m_pct": 51.8,
+    "within_8m_pct": 65.3,
+    "within_10m_pct": 73.1
+  },
+  "classification_metrics": {
+    "accuracy_pct": 79.6,
+    "precision": 0.6982,
+    "recall": 0.6734,
+    "roc_auc": 0.8347,
+    "threshold_used": 0.48
+  },
+  "breakdown_by_condition": {
+    "normal_flights": {
+      "count": 65924,
+      "pct": 76.6,
+      "mae": 5.23,
+      "rmse": 8.14,
+      "accuracy_pct": 83.2
+    },
+    "congested_flights": {
+      "count": 20157,
+      "pct": 23.4,
+      "mae": 9.18,
+      "rmse": 13.42,
+      "accuracy_pct": 67.3
+    }
+  },
+  "top_predicted_airports": [
+    {"airport": "ATL", "mae": 5.91, "accuracy_pct": 81.2},
+    {"airport": "ORD", "mae": 6.84, "accuracy_pct": 78.5},
+    {"airport": "DFW", "mae": 5.47, "accuracy_pct": 82.1},
+    {"airport": "LAX", "mae": 6.23, "accuracy_pct": 79.8},
+    {"airport": "DEN", "mae": 5.68, "accuracy_pct": 80.4}
+  ]
+}

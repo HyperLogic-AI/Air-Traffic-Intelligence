@@ -1,0 +1,20 @@
+{
+  "dataset_source": "BTS TranStats (Jan 2026) - Stratified Sample",
+  "weather_integrated": true,
+  "total_raw_rows": 200000,
+  "valid_rows": 198376,
+  "train_rows": 168619,
+  "test_rows": 29757,
+  "num_features": 65,
+  "congestion_threshold_min": 25.0,
+  "optimal_prob_threshold": 0.48,
+  "mae": 5.429,
+  "rmse": 8.32,
+  "normal_mae": 3.957,
+  "congested_mae": 11.78,
+  "within_5m_pct": 61.9,
+  "within_8m_pct": 80.97,
+  "accuracy_pct": 84.6,
+  "precision": 0.6873,
+  "roc_auc": 0.8193
+}
